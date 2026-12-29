@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dopastrong.com/sitemap.xml
