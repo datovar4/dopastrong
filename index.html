@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://dopastrong.com/">
 <meta property="og:title" content="Dopastrong: Parkinson's research news and exercise"><meta property="og:description" content="Research news in plain words, studies looking for volunteers, and an exercise app that is now in beta."><meta property="og:type" content="website"><meta property="og:url" content="https://dopastrong.com/"><meta property="og:image" content="https://dopastrong.com/img/card.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; font-src 'self'; style-src 'self'; script-src 'self'; media-src 'self'; base-uri 'self'; form-action 'none'">
 <meta name="theme-color" content="#0F5C57">
 <link rel="icon" href="img/icon_64.png"><link rel="apple-touch-icon" href="img/icon_180.png">
 <link rel="stylesheet" href="style.css">
@@ -37,20 +37,22 @@
   <div>
     <p class="beta">Now in beta</p>
     <h2>The Dopastrong exercise app</h2>
-    <p class="lead">Know what to do today, and why. A weekly exercise plan for people with early-stage Parkinson's, modeled on published research.</p>
+    <p class="lead">Open it, and today's workout is right there: what to do, how long it takes, and one button to start.</p>
+    <p class="say">It is a weekly exercise plan for people with early-stage Parkinson's, modeled on published research. The latest research news comes right below the workout.</p>
     <p class="say">We are testing it now, so it isn't in the app stores yet. It is planned for iPhone and Android, free, with no ads and no account.</p>
   </div>
-  <div class="phone"><img src="img/today.webp" width="720" height="1565" alt="The Today screen: 1 workout left, 45 minutes. Strength B has a Start workout button and a short note on the study behind it." loading="lazy"></div>
+  <div class="phone"><img src="img/today.webp" width="720" height="1565" alt="The Today screen: Treadmill Intervals, 30 minutes, with its routine and a Start workout button. Below it, the latest Parkinson’s news." loading="lazy"></div>
 </div></section>
 <section class="white"><div class="wide ask">
   <div>
     <h2>How do I do it?</h2>
     <p class="dose">Do it 10 times. Rest 1 minute. Then do 10 more.</p>
-    <p class="say">Every exercise has a simple page that says how much to do in plain words. Most show where to start and where to finish. A spoken coach can talk you through the whole workout, even with your phone locked.</p>
+    <p class="say">Nearly every exercise has a short clip that shows the move. The muscle that stretches turns red, and the muscle that works turns green. Every step is in plain words.</p>
+    <p class="say">A spoken coach can talk you through the whole workout, even with your phone locked.</p>
   </div>
   <div class="moves">
-    <figure><img src="img/row_start.webp" width="498" height="559" alt="Drawing of a person leaning back, holding straps with straight arms"><figcaption><b>Start</b>Lean back a little, body in one straight line</figcaption></figure>
-    <figure><img src="img/row_finish.webp" width="498" height="559" alt="Drawing of the same person upright, chest pulled up to their hands"><figcaption><b>Finish</b>Pull your chest to your hands, still one straight line</figcaption></figure>
+    <figure><video src="clips/stretch.mp4" poster="img/clip_stretch.webp" width="720" height="720" controls muted loop playsinline preload="none" aria-label="Clip of the seated hamstring stretch: a figure on a chair, one leg straight, leans forward"></video><figcaption><b>Red is stretching</b>Seated hamstring stretch, for the back of the thigh</figcaption></figure>
+    <figure><video src="clips/strength.mp4" poster="img/clip_strength.webp" width="720" height="720" controls muted loop playsinline preload="none" aria-label="Clip of the chest press machine: a seated figure pushes the handles forward"></video><figcaption><b>Green is working</b>Chest press machine, for the chest, shoulders and arms</figcaption></figure>
   </div>
 </div></section>
 <section><div class="wide">
@@ -71,10 +73,10 @@
     <ul class="key"><li class="cardio">Cardio</li><li class="strength">Strength</li><li class="balance">Balance</li><li class="flex">Flexibility</li></ul>
   </div>
   <table class="days"><tbody>
-<tr><th scope="row">Mon</th><td><span class="cardio"><i></i><b>Treadmill</b> <small>24 min</small></span><span class="flex"><i></i><b>Big Movement &amp; Mobility</b> <small>15 min</small></span></td></tr>
+<tr><th scope="row">Mon</th><td><span class="cardio"><i></i><b>Treadmill</b> <small>30 min</small></span><span class="flex"><i></i><b>Big Movement &amp; Mobility</b> <small>15 min</small></span></td></tr>
 <tr><th scope="row">Tue</th><td><span class="balance"><i></i><b>Balance &amp; Agility Circuit</b> <small>20 min</small></span><span class="strength"><i></i><b>Strength A</b> <small>45 min</small></span></td></tr>
-<tr><th scope="row">Wed</th><td><span class="flex"><i></i><b>Big Moves &amp; Stretch</b> <small>10 min</small></span></td></tr>
-<tr><th scope="row">Thu</th><td><span class="balance"><i></i><b>Home Balance</b> <small>15 min</small></span></td></tr>
+<tr><th scope="row">Wed</th><td><span class="balance"><i></i><b>Home Balance</b> <small>15 min</small></span><span class="flex"><i></i><b>Big Moves &amp; Stretch</b> <small>10 min</small></span></td></tr>
+<tr><th scope="row">Thu</th><td>Rest</td></tr>
 <tr><th scope="row">Fri</th><td><span class="cardio"><i></i><b>Treadmill Intervals</b> <small>30 min</small></span><span class="strength"><i></i><b>Strength B</b> <small>45 min</small></span></td></tr>
 <tr><th scope="row">Sat</th><td><span class="cardio"><i></i><b>Racquetball</b> <small>20 min</small></span><span class="flex"><i></i><b>Big Moves &amp; Stretch</b> <small>10 min</small></span></td></tr>
 <tr><th scope="row">Sun</th><td>Rest</td></tr>
@@ -85,7 +87,9 @@
   <ul class="facts">
     <li><h3>Not up to it today?</h3><p>One tap gives you an easier version, a shorter one, a rest day, or tomorrow instead.</p></li>
     <li><h3>Start at your level</h3><p>Four quick questions set your starting point and your safety limits. The gentle start begins with 4 easier weeks.</p></li>
-    <li><h3>At a gym or at home</h3><p>Switch any day to a home version that needs little or no equipment.</p></li>
+    <li><h3>At a gym or at home</h3><p>At the gym, the plan uses common machines, with other choices when one is busy. Switch any day to a home version that needs little or no equipment.</p></li>
+    <li><h3>See your progress</h3><p>Log your weights or minutes and see them on a graph. Finishing a workout earns points and badges.</p></li>
+    <li><h3>Research news in the app</h3><p>The news and the studies looking for volunteers on this site are in the app, too.</p></li>
     <li><h3>Easy to read and tap</h3><p>Large buttons, plain words, dark mode, and text as big as you need.</p></li>
     <li><h3>Something for your doctor</h3><p>Share a 4-week summary with your doctor or physical therapist.</p></li>
     <li><h3>Your information stays yours</h3><p>What you enter stays on your phone. There is no tracking. <a href="privacy/">Read the privacy policy</a></p></li>
